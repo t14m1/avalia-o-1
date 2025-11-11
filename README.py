@@ -1,0 +1,6 @@
+nota1 = float(input("digite a primeira nota: "))
+peso1 = float(input("digite o peso: "))
+nota2 = float(input("digite a segunda nota: "))
+peso2 = float(input("digite o peso: "))
+media = (nota1 * peso1 + nota2 * peso2) / (peso1 + peso2)
+print("A media das notas é:", media)
